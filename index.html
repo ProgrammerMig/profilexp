@@ -1,21 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Portfólio</title>
+    <title>ProfileXP - Portfólio</title>
+    <link rel="shortcut icon" href="assets/windows-xp.png" type="image/x-icon">
 </head>
 <body>
-    <div class="container">
-        <img src="assets/bg.jpg" class="fundo">
-    </div>
-    <div class="taskbar">
-        <div class="time">
-            
+    <div id="popup-structure" class="hidden">
+        <div class="popup">
+            <!-- Aqui fica as informações da cabeça do popup -->
+            <div class="popup-header">
+                <div style="display: flex; flex-direction: row; 
+                margin-left: 10px; gap: 10px; align-items: center; 
+                color: white;">
+                    <img src="assets/apps/sofiaarruda.png" alt="" id="popup-icon">
+                    <p id="popup-name">Placeholder</p>
+                </div>
+                <div style="display: flex; flex-direction: row;
+                align-items: center;">
+                    <div id="closebtn" onclick="closepopup()">
+                        <p style="margin-top: 5px; pointer-events: none; font-weight: bold;">X</p>
+                    </div>
+                </div>
+            </div>
+            <div class="popup-body">
+
+            </div>
         </div>
     </div>
 
+    <div class="container">
+        <img src="assets/bg.jpg" class="fundo">
+        <!-- Aplicativos -->
+        <div class="apps">
+            <!-- App 1 -->
+            <div class="app" onclick="openpopup('sofiaarruda')">
+                <img src="assets/apps/sofiaarruda.png" alt="" id="app-icon">
+                <p id="app-name">Sofia Arruda</p>
+            </div>
+
+            <!-- App 2 -->
+            <div class="app" onclick="openpopup('miguelthomas')">
+                <img src="assets/apps/miguelthomas.png" alt="" id="app-icon">
+                <p id="app-name">Miguel Thomas</p>
+            </div>
+
+            <!-- App 3 -->
+            <div class="app" onclick="openpopup('raissalara')">
+                <img src="assets/apps/raissalara.png" alt="" id="app-icon">
+                <p id="app-name">Raissa Lara</p>
+            </div>
+
+            <!-- App 4 -->
+            <div class="app" onclick="openpopup('nayaratavares')">
+                <img src="assets/apps/nayaratavares.png" alt="" id="app-icon">
+                <p id="app-name">Nayara Tavares</p>
+            </div>
+
+            <!-- App 5 -->
+            <div class="app" onclick="openpopup('miguelsampaio')">
+                <img src="assets/apps/miguelsampaio.png" alt="" id="app-icon">
+                <p id="app-name">Miguel Sampaio</p>
+            </div>
+
+            <!-- App 6 -->
+            <div class="app" onclick="openpopup('lucasdemarco')">
+                <img src="assets/apps/lucasdemarco.png" alt="" id="app-icon">
+                <p id="app-name">Lucas de Marco</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="taskbar">
+        <div class="startmenu">
+            <img src="assets/windows-xp.png" alt="" id="startmenu-logo">
+            <p style="font-style: italic; color: white; font-size: 20pt; pointer-events: none;">start</p>
+        </div>
+        <div class="time">
+            <p id="horas">--:--</p>
+        </div>
+    </div>
     <script src="script.js"></script>
 </body>
 </html>

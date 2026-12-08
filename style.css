@@ -1,22 +1,23 @@
 *{
     margin: 0;
     padding: 0;
+    font-family: Tahoma;
 }
 body{
     background-color: #000000;
-    overflow: hidden;
+    overflow: hidden
 }
 
 .container {
     position: absolute;
     width: 100%;
     height: 100%;
-    background-color: #fff;
 }
 
 .fundo{
     position: absolute;
     transform: translate(-50%, -50%);
+    opacity: 0.85;
     top: 50%;
     left: 50%;
 
@@ -24,11 +25,16 @@ body{
     height: 100%;
 
     z-index: 0;
+    pointer-events: none;
     object-fit: cover;
 }
 
 .taskbar{
     position: fixed;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
     z-index: 10;
     background-color: #2070F8;
     bottom: 0;
@@ -40,11 +46,167 @@ body{
     border-bottom: 3px solid #1455D4;
 }
 
+.startmenu{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+    justify-self: left;
+
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    width: 150px;
+    height: 43px;
+    background: linear-gradient(#45721b, #3dad33, #45721b);
+    box-shadow: 0px 0px 3px 5px #00000036;
+}
+
+.startmenu:hover{
+    background: linear-gradient(#508520, #47c73b, #508520);
+}
+
+#startmenu-logo{
+    width: 40px;
+    height: 35px;
+    margin-left: -15px;
+}
+
 .time{
     position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    pointer-events: none;
+    justify-content: center;
+
     justify-self: right;
-    width: 150px;
-    height: 50px;
+
+    width: 125px;
+    height: 45px;
     background-color: #4B94FF;
     border-left: 3px solid #1455D4;
+}
+
+#horas{
+    color: white;
+    font-size: 15pt;
+}
+
+/* Aplicativos */
+.apps{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: absolute;
+
+    padding: 30px;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.app{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    gap: 10px;
+    
+    width: 100px;
+    height: 100px;
+}
+
+.app:hover #app-name{
+    background-color: blue;
+}
+
+#app-icon{
+    width: 50px;
+    height: auto;
+}
+
+#app-name{  
+    font-size: 10pt;
+    text-align: center;
+    pointer-events: none;
+    color: white;
+}
+
+/* Pop-up */
+#popup-structure{
+    position: absolute;
+    flex-direction: row;
+    justify-items: center;
+    align-content: center;
+
+    width: 100%;
+    height: 100%;
+    background-color: #00000080;
+    z-index: 9;
+}
+
+.popup{
+    display: flex;
+    flex-direction: column;
+    
+    width: 60vw;
+    height: 75vh;
+    background-color: #d4d4d4;
+    box-shadow: 0px 0px 0px 5px #1455D4;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+}
+
+.popup-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #1455D4;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
+    padding: 5px;
+}
+
+#popup-icon{
+    width: 25px;
+    height: auto;
+    margin-bottom: 3px;
+}
+
+#closebtn{
+    background: linear-gradient(rgb(253, 87, 87), rgb(182, 45, 45));
+    box-shadow: 0px 0px 0px 2px white;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    color: white;
+} #closebtn:hover{
+    transform: scale(1.1)
+}
+
+.popup-body{
+    background-color: #e7e7e7;
+    align-self: center;
+    width: 98%;
+    height: 100%;
+}
+
+/* Estados */
+.hidden{
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.1s;
+}
+
+.shown{
+    opacity: 1;
+    pointer-events: all;
+    transition: 0.1s;
 }
