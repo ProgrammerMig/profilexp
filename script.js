@@ -194,6 +194,90 @@ function openpopup(app){
             </div>`
     } else if (app == "lucasdemarco"){
         popup_name.innerText = 'Lucas de Marco' + ' - Portfólio'
+        popup_body.innerHTML = `
+                <!-- Profile é pra colocar suas informações! -->
+                <div id="profile">
+                    <!-- Sua foto de perfil aqui -->
+                    <img src="assets/popup-images/Lucasdemarco.jpg" id="profile-picture" alt="pfp">
+
+                    <!-- Nessa div que tem as informações. -->
+                    <div style="text-align: left;">
+                        <!-- Nome completo -->
+                        <h3 id="profile-name">Lucas Santos De Marcos</h3>
+
+                        <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+                        <p id="profile-bio">Estudo programação porque gosto da área e tenho curiosidade sobre como são feitos os sites e jogos</p>
+                        <p id="profile-bio">Estudo porque acho divertido e tenho o desejo de seguir na área</p>
+
+                        <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+                        <div id="socials">
+                            <div id="social">
+                                <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                    <!-- MUDA A HREF! -->
+                                    <a href="https://github.com/LucasDemarco-dev" target="_blank">
+                                        <img src="assets/github-icon.png" id="social-icon">
+                                    </a>
+                                    <!-- NOME DO PERFIL -->
+                                    <p>LucasDemarco-dev</p>
+                                </div>
+                                <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                    <img src="assets/gmail.png" id="social-icon">
+                                    <!-- SEU E-MAIL DA ESCOLA -->
+                                    <p>lucas.marcos@aluno.cps.sp.gov.br</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <!-- Aqui que vai ter os projetos. -->
+                <div>
+                    <h3 id="title">Projetos selecionados</h3>
+                    <div id="projects">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/LucasD1.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">Cine D.Mark</p>
+                                <p id="project-bio">Site filmes criado para apaixonados por Cinema</p>
+                                <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript, Na criação melhorei minha criatividade e raciocínio para solução de problemas</p>
+                                <!-- Botão que leva pro site, mude a href! -->
+                                <a href="https://lucasdemarco-dev.github.io/Trabalho_CineD.Mark/index.html" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/LucasDemarco-dev/Trabalho_CineD.Mark" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                        <hr id="project-hr">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/LucasD2.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">Samaritano</p>
+                                <p id="project-bio">Samaritano é um projejo de simulação de um poligrafo e foi criado inspirado em 3 series de ficção cientifica (The Machine, Samaritan e Person of Interest)</p>
+                                <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript, Com ele aprendi a fazer gráficos que se adaptam de acordo com suas respostas</p>
+                                <!-- Botão que leva pro site, mude a href! -->
+                                <a href="https://lucasdemarco-dev.github.io/Poligrafo/" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/LucasDemarco-dev/Poligrafo" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                        <hr id="project-hr">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/LucasD3.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">DM Emulators</p>
+                                <p id="project-bio">Dm Emulators foi criado para pessoas que gostam de jogos mas não conseguem arcar com os preços q são muitas vezes exorbitantes</p>
+                                <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript, Foi um trabalho colocou tudo o que aprendi em prática</p>
+                                <!-- Botão que leva pro site, mude a href! -->
+                                <a href="https://lucasdemarco-dev.github.io/DMEmulators/" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/LucasDemarco-dev/DMEmulators" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        `
     }
 }
 
