@@ -113,6 +113,85 @@ function openpopup(app){
         popup_name.innerText = 'Nayara Tavares' + ' - Portfólio'
     } else if (app == "miguelsampaio"){
         popup_name.innerText = 'Miguel Sampaio' + ' - Portfólio'
+        popup_body.innerHTML = `
+        <!-- Profile é pra colocar suas informações! -->
+            <div id="profile">
+                <!-- Sua foto de perfil aqui -->
+                <img src="assets/popup-images/pfps/miguelsampaio.png" id="profile-picture" alt="pfp">
+                <!-- Nessa div que tem as informações. -->
+                <div style="text-align: left;">
+                    <!-- Nome completo -->
+                    <h3 id="profile-name">Miguel Silva Sampaio</h3>
+                    <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+                    <p id="profile-bio">Estudo programação pois meu sonho é viver desenvolvendo games, afinal é minha paixão.</p>
+                    <p id="profile-bio">Gosto de criar programas, interfaces e sites. Também tenho interesse em hardware.</p>
+                    <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+                    <div id="socials">
+                        <div id="social">
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <!-- MUDA A HREF! -->
+                                <a href="https://github.com/MigSampaioDev" target="_blank">
+                                    <img src="assets/github-icon.png" id="social-icon">
+                                </a>
+                                <!-- NOME DO PERFIL -->
+                                <p>MigSampaioDev</p>
+                            </div>
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <img src="assets/gmail.png" id="social-icon">
+                                <!-- SEU E-MAIL DA ESCOLA -->
+                                <p>miguel.sampaio@aluno.cps.sp.gov.br</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-- Aqui que vai ter os projetos. -->
+            <div>
+                <h3 id="title">Projetos selecionados</h3>
+                <div id="projects">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/miguels-1.png" id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name">The Game Buyers!</p>
+                            <p id="project-bio">'The Game Buyers!' é, em suma, um projeto de uma loja virtual de jogos. Seu intuito é mostrar vários jogos (muitos dos quais que eu pessoalmente joguei/pretendo jogar)</p>
+                            <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript. Com 'The Game Buyers', eu pude compreender como se monta uma estrutura de uma loja virtual (ex.: Amazon, Mercado Livre, etc.), expandi também a minha compreensão á cerca da função de comentários de usuários, no caso, a principal função de todo o aplicativo.</p>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://migsampaiodev.github.io/projeto-game_buyers/" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/MigSampaioDev/projeto-game_buyers" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                    <hr id="project-hr">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/miguels-2.png" id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name">Project Force</p>
+                            <p id="project-bio">Project Force é um site de minha autoria baseado em Star Wars - seu principal propósito é fazer o usuário responder algumas perguntas envolvendo ética/moralidade, assim decidindo qual seria a cor de seu sabre de luz caso fosse um Jedi/Sith na galáxia.</p>
+                            <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript. Uma das minhas principais dificuldades foi alinhar as imagens do Yoda e o Palpatine na seção inicial, o que acabou falhando devido á resolução das duas imagens. Apesar disso, consegui aprender a fazer a máquina ler as respostas que cada usuário inseria usando JavaScript, no fim, eu me diverti bastante.</p>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://migsampaiodev.github.io/mig_sampaio-project_force/" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/MigSampaioDev/mig_sampaio-project_force" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                    <hr id="project-hr">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/miguels-3.png" id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name">Projeto Kamurocho</p>
+                            <p id="project-bio">Mais um projeto meu baseado em uma ficção do meu interesse - Projeto Kamurocho se trata de um site baseado na série de jogos Yakuza/Like a Dragon, aonde há um contador marcando o tempo até o início de um festival comemorando o aniversário da cidade de Kamurocho (a principal cidade onde o jogo se passa). Note que a contagem está zerada pois o período definido no código já se passou.</p>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://migsampaiodev.github.io/projeto_festival-kamurocho/" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/MigSampaioDev/projeto_festival-kamurocho" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>`
     } else if (app == "lucasdemarco"){
         popup_name.innerText = 'Lucas de Marco' + ' - Portfólio'
     }
