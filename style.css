@@ -156,6 +156,7 @@ body{
     
     width: 60vw;
     height: 75vh;
+    overflow: hidden;
     background-color: #d4d4d4;
     box-shadow: 0px 0px 0px 5px #1455D4;
     border-top-left-radius: 7px;
@@ -191,12 +192,117 @@ body{
     transform: scale(1.1)
 }
 
-.popup-body{
+#popup-body{
     background-color: #e7e7e7;
     align-self: center;
-    width: 98%;
+    padding: 20px;
+    overflow: scroll;
+    
+    width: 93%;
     height: 100%;
 }
+
+#profile{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:inherit;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+#profile-picture{
+    width: 250px;
+    height: 250px;
+}
+
+#profile-name{
+    font-size: 20pt;
+    margin-bottom: 5px;
+}
+
+#profile-bio{
+    font-style: italic;
+    font-size: 13pt;
+    color: #00000082
+}
+
+#social{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 5px;
+}
+
+#social-icon{
+    width: 35px;
+    height: 35px;
+}
+
+hr{
+    border: 1px #000 solid;
+    width: 100%;
+}
+
+/* projetos */
+#title{
+    font-size: 25pt;
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+
+#project{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+#project-hr{
+    border: 2px #9a9a9a dotted;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+#project-reverse{
+    display: flex;
+    flex-direction: row-reverse;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+#project-info{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#project-info-reverse{
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 15px;
+}
+
+#project-name{
+    font-size: 20pt;
+    font-weight: bold;
+}
+
+#project-bio{
+    font-style: italic;
+    font-size: 10pt;
+    max-width: 450px;
+    min-width: 300px;
+}
+
+#project-thumbnail{
+    width: 300px;
+    height: 290px;
+    border-radius: 8px;
+}
+
 
 /* Estados */
 .hidden{
