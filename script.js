@@ -109,6 +109,95 @@ function openpopup(app){
         `
     } else if (app == "raissalara"){
         popup_name.innerText = 'Raissa Lara' + ' - Portfólio'
+        popup_body.innerHTML = `
+            <!-- Profile é pra colocar suas informações! -->
+    <div id="profile">
+        <!-- Sua foto de perfil aqui -->
+        <img src="assets/popup-images/pfps/RaissaLara.jpg" id="profile-picture" alt="pfp">
+
+        <!-- Nessa div que tem as informações. -->
+        <div style="text-align: left;">
+            <!-- Nome completo -->
+            <h3 id="profile-name">Raissa Lara Moura Machado</h3>
+
+            <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+            <p id="profile-bio">Estudo sobre esse por interesse em saber como funciona os códigos por trás dos sites.</p>
+            <p id="profile-bio">Gosto de pensar na parte de design do site.</p>
+
+            <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+            <div id="socials">
+                <div id="social">
+                    <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                        <!-- MUDA A HREF! -->
+                        <a href="https://github.com/raiCSSa-23" target="_blank">
+                            <img src="assets/github-icon.png" id="social-icon">
+                        </a>
+                        <!-- NOME DO PERFIL -->
+                        <p>raiCSSa-23</p>
+                    </div>
+                    <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                        <img src="assets/gmail.png" id="social-icon">
+                        <!-- SEU E-MAIL DA ESCOLA -->
+                        <p>raissa.machado@aluno.cps.sp.gov.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- Aqui que vai ter os projetos. -->
+    <div>
+        <h3 id="title">Projetos selecionados</h3>
+        <div id="projects">
+            <div id="project">
+                <img src="assets/popup-images/projects/raissat-1.png" id="project-thumbnail">
+                <!-- INFORMAÇÕES DO PROJETO -->
+                <div id="project-info">
+                    <p id="project-name">SoundWave</p>
+                    <p id="project-bio">SoundWave é um website que divulga informações de um festival musical fictício com o mesmo nome. Este festival é inspirado em eventos que combinam música, diversão e atividades na água, proporcionando uma experiência descontraída e interativa ao público.</p>
+                    <p id="project-bio">Foram utilizadas as linguagens HTML, CSS e JavaScript para a criação dese site.</p>
+                    <!-- Botão que leva pro site, mude a href! -->
+                    <a href="https://raicssa-23.github.io/soundwave-projeto/" target="_blank" id="project-btn">Visite a
+                        página!</a>
+                    <!-- Botão que leva pro repositório, mude a href! -->
+                    <a href="https://github.com/raiCSSa-23/soundwave-projeto" target="_blank" id="project-btn">Repositório
+                        GitHub</a>
+                </div>
+            </div>
+            <hr id="project-hr">
+            <div id="project">
+                <img src="assets/popup-images/projects/raissat-2.png" id="project-thumbnail">
+                <!-- INFORMAÇÕES DO PROJETO -->
+                <div id="project-info">
+                    <p id="project-name">Polígrafo</p>
+                    <p id="project-bio">Este projeto é uma simulação de um poliígrafo.</p>
+                    <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript.</p>
+                    <!-- Botão que leva pro site, mude a href! -->
+                    <a href="https://raicssa-23.github.io/projeto-poligrafo/" target="_blank" id="project-btn">Visite a
+                        página!</a>
+                    <!-- Botão que leva pro repositório, mude a href! -->
+                    <a href="https://github.com/raiCSSa-23/projeto-poligrafo" target="_blank" id="project-btn">Repositório
+                        GitHub</a>
+                </div>
+            </div>
+            <hr id="project-hr">
+            <div id="project">
+                <img src="assets/popup-images/projects/raissat-3.png" id="project-thumbnail">
+                <!-- INFORMAÇÕES DO PROJETO -->
+                <div id="project-info">
+                    <p id="project-name">VivaFruta</p>
+                    <p id="project-bio">VivaFruta é um site criado no intuito de ser um E-commerce de hortifruti.</p>
+                    <p id="project-bio">Foram utilizados HTML, CSS e JavaScript na criação do site.</p>
+                    <!-- Botão que leva pro site, mude a href! -->
+                    <a href="https://raicssa-23.github.io/vivafruta-projeto/" target="_blank"
+                        id="project-btn">Visite a página!</a>
+                    <!-- Botão que leva pro repositório, mude a href! -->
+                    <a href="https://github.com/raiCSSa-23/vivafruta-projeto" target="_blank" id="project-btn">Repositório
+                        GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>`
     } else if (app == "nayaratavares"){
         popup_name.innerText = 'Nayara Tavares' + ' - Portfólio'
     } else if (app == "miguelsampaio"){
