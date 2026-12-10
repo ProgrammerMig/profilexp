@@ -314,38 +314,6 @@ function openpopup(app){
                 </div>
             </div>
             <hr>
-            <!-- Profile é pra colocar suas informações! -->
-            <div id="profile">
-                <!-- Sua foto de perfil aqui -->
-                <img src="assets/popup-images/pfps/miguelsampaio.png" id="profile-picture" alt="pfp">
-                <!-- Nessa div que tem as informações. -->
-                <div style="text-align: left;">
-                    <!-- Nome completo -->
-                    <h3 id="profile-name">Nayara Tavares Nascimento</h3>
-                    <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
-                    <p id="profile-bio">Estudo programação por ser um mercado promissor e por poder trabalhar com projetos de jogos no futuro.</p>
-                    <p id="profile-bio">Tenho bastante interesse em Interface Web e em Hardware.</p>
-                    <!-- Nessa div é pra colocar o github e o e-mail da escola -->
-                    <div id="socials">
-                        <div id="social">
-                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
-                                <!-- MUDA A HREF! -->
-                                 <a href="https://github.com/Nayara3808" target="_blank">
-                                    <img src="assets/github-icon.png" id="social-icon">
-                                </a>
-                                <!-- NOME DO PERFIL -->
-                                <p>Nayara3808</p>
-                            </div>
-                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
-                                <img src="assets/gmail.png" id="social-icon">
-                                <!-- SEU E-MAIL DA ESCOLA -->
-                                <p>nayara.nascimento01@aluno.cps.sp.gov.br</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <hr>
             <!-- Aqui que vai ter os projetos. -->
             <div>
                 <h3 id="title">Projetos selecionados</h3>
