@@ -200,6 +200,119 @@ function openpopup(app){
     </div>`
     } else if (app == "nayaratavares"){
         popup_name.innerText = 'Nayara Tavares' + ' - Portfólio'
+        popup_body.innerHTML = `
+        <!-- Profile é pra colocar suas informações! -->
+            <div id="profile">
+                <!-- Sua foto de perfil aqui -->
+                <img src="assets/popup-images/pfps/Nayara.png" id="profile-picture" alt="pfp">
+                <!-- Nessa div que tem as informações. -->
+                <div style="text-align: left;">
+                    <!-- Nome completo -->
+                    <h3 id="profile-name">Nayara Tavares Nascimento</h3>
+                    <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+                    <p id="profile-bio">Estudo programação por ser um mercado promissor e por poder trabalhar com projetos de jogos no futuro.</p>
+                    <p id="profile-bio">Tenho bastante interesse em Interface Web e em Hardware.</p>
+                    <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+                    <div id="socials">
+                        <div id="social">
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <!-- MUDA A HREF! -->
+                                 <a href="https://github.com/Nayara3808" target="_blank">
+                                    <img src="assets/github-icon.png" id="social-icon">
+                                </a>
+                                <!-- NOME DO PERFIL -->
+                                <p>Nayara Tavares</p>
+                            </div>
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <img src="assets/gmail.png" id="social-icon">
+                                <!-- SEU E-MAIL DA ESCOLA -->
+                                <p>nayara.nascimento01@aluno.cps.sp.gov.br</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-- Profile é pra colocar suas informações! -->
+            <div id="profile">
+                <!-- Sua foto de perfil aqui -->
+                <img src="assets/popup-images/pfps/miguelsampaio.png" id="profile-picture" alt="pfp">
+                <!-- Nessa div que tem as informações. -->
+                <div style="text-align: left;">
+                    <!-- Nome completo -->
+                    <h3 id="profile-name">Nayara Tavares Nascimento</h3>
+                    <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+                    <p id="profile-bio">Estudo programação por ser um mercado promissor e por poder trabalhar com projetos de jogos no futuro.</p>
+                    <p id="profile-bio">Tenho bastante interesse em Interface Web e em Hardware.</p>
+                    <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+                    <div id="socials">
+                        <div id="social">
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <!-- MUDA A HREF! -->
+                                 <a href="https://github.com/Nayara3808" target="_blank">
+                                    <img src="assets/github-icon.png" id="social-icon">
+                                </a>
+                                <!-- NOME DO PERFIL -->
+                                <p>Nayara3808</p>
+                            </div>
+                            <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                <img src="assets/gmail.png" id="social-icon">
+                                <!-- SEU E-MAIL DA ESCOLA -->
+                                <p>nayara.nascimento01@aluno.cps.sp.gov.br</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-- Aqui que vai ter os projetos. -->
+            <div>
+                <h3 id="title">Projetos selecionados</h3>
+                <div id="projects">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/Nayara1.png id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name"> Rousalie Boutique</p>
+                            <p id="project-bio">
+                            Rousalie Boutique é uma loja virtual de roupas que visa a elegância e autoestima de jovens mulheres.
+                            </p>
+                            <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript. Com Rousalie Boutique, eu pude compreender como se monta uma estrutura de uma loja virtual (ex.: Amazon, Mercado Livre, etc.), expandi também a minha compreensão á cerca da função de comentários de usuários, no caso, a principal função de todo o site.</p>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/RousalieBoutique" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/RousalieBoutique" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                    <hr id="project-hr">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/Nayara2.png" id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name">HackGame</p>
+                            <p id="project-bio">O HackGame é um jogo que simula um Hackeamento com perguntas de lógica e criptografia e matemática baseado em jogos como "Enigma Negro" e "Não Acredite nas Mentiras dele".</p>
+                            <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript. Minhas principais dificuldades foram a transição de uma tela HTML para outra e as questões de lógica em si.</p>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/HackGame" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/HackGame" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                    <hr id="project-hr">
+                    <div id="project">
+                        <img src="assets/popup-images/projects/Nayara3.png" id="project-thumbnail">
+                        <!-- INFORMAÇÕES DO PROJETO -->
+                        <div id="project-info">
+                            <p id="project-name">Projeto Contador Lunar</p>
+                            <p id="project-bio">Esse projeto é um contador que conta quantos dias até o próximo Eclipse Lunar. Além de contar os dias, horas, minutos e segundos, o site, em seu pleno desenvolvimento, mandará um e-mail uma semana antes do evento (a data foi alterada, pois a data do último eclipse esse ano já passou).>
+                            <!-- Botão que leva pro site, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/ProjContador" target="_blank" id="project-btn">Visite a página!</a>
+                            <!-- Botão que leva pro repositório, mude a href! -->
+                            <a href="https://github.com/Nayara3808/Meus-projetos/tree/main/ProjContador" target="_blank" id="project-btn">Repositório GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>`
     } else if (app == "miguelsampaio"){
         popup_name.innerText = 'Miguel Sampaio' + ' - Portfólio'
         popup_body.innerHTML = `
