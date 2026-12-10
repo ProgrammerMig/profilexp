@@ -287,7 +287,7 @@ function openpopup(app){
                 <!-- Profile é pra colocar suas informações! -->
                 <div id="profile">
                     <!-- Sua foto de perfil aqui -->
-                    <img src="assets/popup-images/Lucasdemarco.jpg" id="profile-picture" alt="pfp">
+                    <img src="assets/popup-images/pfps/Lucasdemarco.jpg" id="profile-picture" alt="pfp">
 
                     <!-- Nessa div que tem as informações. -->
                     <div style="text-align: left;">
@@ -365,6 +365,31 @@ function openpopup(app){
                             </div>
                         </div>
                     </div>
+                </div>
+        `
+    } else if (app == 'info'){
+        popup_name.innerText = 'Informações'
+        popup_body.innerHTML = `
+                    <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <h2>Escola: ETEC Antônio Furlan</h2>
+                    <h2>Curso: 2° ano - Informática</h2>
+                    <h2>Componente: Interfaces Web II</h2>
+                    <h2>Professora: Debora Paulo</h2>
+                    <hr>
+                    <h2>Integrantes do grupo</h2>
+                    <div style="margin-left: 20px;">
+                        <ul>
+                            <li>Miguel Thomas dos Santos Cavalheiro</li>
+                            <li>Miguel Silva Sampaio</li>
+                            <li>Sofia Arruda da Silva</li>
+                            <li>Lucas Santos de Marco</li>
+                            <li>Raissa Lara Moura Machado</li>
+                            <li>Nayara Tavares Nascimento</li>
+                        </ul>
+                    </div>
+                    <hr>
+                    <h2>Proposta do portfólio:</h2>
+                    <p>Nossa ideia foi se inspirar na antiga interface do Windows XP para criar um portfólio mais interativo e dinâmico. Clique nos aplicativos para abrir um popup contendo breves informações nossas e sobre nossos melhores projetos desenvolvidos ao longo desse ano!</p>
                 </div>
         `
     }
