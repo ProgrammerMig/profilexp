@@ -110,7 +110,7 @@ function openpopup(app){
     } else if (app == "raissalara"){
         popup_name.innerText = 'Raissa Lara' + ' - Portfólio'
         popup_body.innerHTML = `
-            <!-- Profile é pra colocar suas informações! -->
+                <!-- Profile é pra colocar suas informações! -->
     <div id="profile">
         <!-- Sua foto de perfil aqui -->
         <img src="assets/popup-images/pfps/RaissaLara.jpg" id="profile-picture" alt="pfp">
@@ -150,7 +150,7 @@ function openpopup(app){
         <h3 id="title">Projetos selecionados</h3>
         <div id="projects">
             <div id="project">
-                <img src="assets/popup-images/projects/raissat-1.png" id="project-thumbnail">
+                <img src="assets/popup-images/projects/raissa-1.png" id="project-thumbnail">
                 <!-- INFORMAÇÕES DO PROJETO -->
                 <div id="project-info">
                     <p id="project-name">SoundWave</p>
@@ -166,7 +166,7 @@ function openpopup(app){
             </div>
             <hr id="project-hr">
             <div id="project">
-                <img src="assets/popup-images/projects/raissat-2.png" id="project-thumbnail">
+                <img src="assets/popup-images/projects/raissa-2.png" id="project-thumbnail">
                 <!-- INFORMAÇÕES DO PROJETO -->
                 <div id="project-info">
                     <p id="project-name">Polígrafo</p>
@@ -182,7 +182,7 @@ function openpopup(app){
             </div>
             <hr id="project-hr">
             <div id="project">
-                <img src="assets/popup-images/projects/raissat-3.png" id="project-thumbnail">
+                <img src="assets/popup-images/projects/raissa-3.png" id="project-thumbnail">
                 <!-- INFORMAÇÕES DO PROJETO -->
                 <div id="project-info">
                     <p id="project-name">VivaFruta</p>
