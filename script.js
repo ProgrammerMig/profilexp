@@ -21,6 +21,87 @@ function openpopup(app){
 
     if(app == "sofiaarruda"){
         popup_name.innerText = 'Sofia Arruda' + ' - Portfólio'
+        popup_body.innerHTML = `                <!-- Profile é pra colocar suas informações! -->
+                <div id="profile">
+                    <!-- Sua foto de perfil aqui -->
+                    <img src="assets/popup-images/pfps/sofiapfp.jpeg" id="profile-picture" alt="pfp">
+
+                    <!-- Nessa div que tem as informações. -->
+                    <div style="text-align: left;">
+                        <!-- Nome completo -->
+                        <h3 id="profile-name">Sofia Arruda da Silva</h3>
+
+                        <!-- Colocar o que gosta de estudar e por que estuda (na área de programação) -->
+                        <p id="profile-bio">Estudo programação para mergulhar no mar de possibilidades que o T.I proporciona profissionalmente</p>
+                        <p id="profile-bio">Gosto de trabalhar com JavaScript e Banco de dados focando no back-end</p>
+
+                        <!-- Nessa div é pra colocar o github e o e-mail da escola -->
+                        <div id="socials">
+                            <div id="social">
+                                <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                    <!-- MUDA A HREF! -->
+                                    <a href="https://github.com/s0fiaArruda" target="_blank">
+                                        <img src="assets/github-icon.png" id="social-icon">
+                                    </a>
+                                    <!-- NOME DO PERFIL -->
+                                    <p>s0fiaArruda</p>
+                                </div>
+                                <div style="display: flex; flex-direction: row; align-items: center; gap: 15px">
+                                    <img src="assets/gmail.png" id="social-icon">
+                                    <!-- SEU E-MAIL DA ESCOLA -->
+                                    <p>sofia.silva53@aluno.cps.sp.gov.br</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <!-- Aqui que vai ter os projetos. -->
+                <div>
+                    <h3 id="title">Projetos selecionados</h3>
+                    <div id="projects">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/sofia1.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">Cup's Store Simulator</p>
+                                <p id="project-bio">Cup's Store Simulator é um simulador de loja de cupcakes, onde os clientes chegam ao balção e você deve escolher a opção correta, assim conseguindo pontos</p>
+                                <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript, com Cup's Store Simulator, Melhorei muito meu conhecimento em javaScript e meu raciocinio lógico, além das habilidades de pesquisa e compreenção sobre novos blocos de código</p>
+                                <!-- Botão que leva pro site, mude a href! -->
+                                <a href="https://s0fiaarruda.github.io/trabalhoIW/projeto-cupcake/" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/s0fiaArruda/trabalhoIW/tree/main" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                        <hr id="project-hr">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/sofia2.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">FACE official Website</p>
+                                <p id="project-bio"> FACE official Website é um projeto que sua caracteristica principal era uma contagem regressiva de dias, A base do projeto era um show, e o stie era um site de informações com compra de ingresso </p>
+                                <p id="project-bio">No projeto, foram utilizados HTML, CSS e JavaScript, com ele, aprendi a fazer um site completamente responsivo e a manipulação de elementos do CSS além do próprio cronômetro </p>
+                                <a href="https://s0fiaarruda.github.io/trabalhocontador/" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/s0fiaArruda/trabalhocontador/" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                        <hr id="project-hr">
+                        <div id="project">
+                            <img src="assets/popup-images/projects/sofia3.png" id="project-thumbnail">
+                            <!-- INFORMAÇÕES DO PROJETO -->
+                            <div id="project-info">
+                                <p id="project-name">Sebo</p>
+                                <p id="project-bio">Sebo foi um projeto com a proposta de fazer um e-commerce. no meu caso utilizaei da ideia de um sebo/livraria para cumprir a proposta</p>
+                                <p id="project-bio">No projeto, foram utilizados HTML e CSS. A coisa mais interessante do projeto é o banner que foi feito inteiramente no css do projeto. com isso descobri novas fontes de auxilio e novas formas de deixar o site mais bonito e bem estruturado</p>
+                                <!-- Botão que leva pro site, mude a href! -->
+                                <a href="https://github.com/s0fiaArruda/projeto-cebo" target="_blank" id="project-btn">Visite a página!</a>
+                                <!-- Botão que leva pro repositório, mude a href! -->
+                                <a href="https://github.com/s0fiaArruda/projeto-cebo" target="_blank" id="project-btn">Repositório GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>`
     } else if (app == "miguelthomas"){
         popup_name.innerText = 'Miguel Thomas' + ' - Portfólio'
         popup_body.innerHTML = `
