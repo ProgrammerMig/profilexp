@@ -319,7 +319,7 @@ function openpopup(app){
                 <h3 id="title">Projetos selecionados</h3>
                 <div id="projects">
                     <div id="project">
-                        <img src="assets/popup-images/projects/Nayara1.png id="project-thumbnail">
+                        <img src="assets/popup-images/projects/Nayara1.png" id="project-thumbnail">
                         <!-- INFORMAÇÕES DO PROJETO -->
                         <div id="project-info">
                             <p id="project-name"> Rousalie Boutique</p>
